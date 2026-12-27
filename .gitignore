@@ -1,0 +1,14 @@
+*.iso
+*.img
+*.log
+cache/
+binary/
+build/
+out/
+
+__pycache__/
+*.py[cod]
+*.py
+*.pyd
+.venv/
+venv/
