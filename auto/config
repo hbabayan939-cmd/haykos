@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+lb config noauto \
+    --mode debian \
+    --distribution bookworm \
+    --architectures amd64 \
+    --binary-images iso-hybrid \
+    --archive-areas "main contrib non-free non-free-firmware" \
+    --linux-flavours amd64 \
+    --debian-installer false \
+    --iso-application "HaykOS" \
+    --iso-publisher "HaykOS" \
+    --iso-volume "HAYKOS" \
+    --image-name "haykos-amd64" \
+    "$@"

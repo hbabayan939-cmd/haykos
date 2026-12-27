@@ -1,0 +1,23 @@
+# Live system and kernel
+live-boot
+live-config
+linux-image-amd64
+systemd-sysv
+
+# Network and firmware
+network-manager
+firmware-linux
+firmware-misc-nonfree
+
+# Basic system tools
+ca-certificates
+curl
+less
+locales
+nano
+sudo
+vim-tiny
+iproute2
+iputils-ping
+pciutils
+usbutils
